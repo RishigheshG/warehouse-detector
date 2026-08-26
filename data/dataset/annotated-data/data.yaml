@@ -1,0 +1,9 @@
+names:
+  0: Label
+  1: QR Code
+  2: Box
+  3: Bottle
+  4: Packet
+  5: Book
+path: .
+train: train.txt
