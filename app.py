@@ -1,8 +1,10 @@
 import gradio as gr
 from ultralytics import YOLO
+import spaces
 
 model = YOLO('best.pt')
 
+@spaces.GPU
 def detect(image):
     results = model(image)
     return results[0].plot() # type: ignore
