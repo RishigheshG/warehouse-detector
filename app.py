@@ -1,7 +1,7 @@
 import gradio as gr
 from ultralytics import YOLO
 
-model = YOLO('runs/detect/warehouse_v1/weights/best.pt')
+model = YOLO('best.pt')
 
 def detect(image):
     results = model(image)
@@ -15,4 +15,4 @@ demo = gr.Interface(
     description='Upload a photo of a cluttered bin or shelf to detect boxes, bottles, tools, and more.'
 )
 
-demo.launch(share=True)  # share=True gives a public link, valid ~72 hours
+demo.launch()
